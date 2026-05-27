@@ -42,4 +42,8 @@ You have the right to:
 - Request correction or deletion of your data.
 
 ## 7. Contact Us
-If you have any questions about this Privacy Policy or wish to exercise your rights, please join our Support Server and contact the developer.
+## 7. Contact Us
+If you have any questions about this Privacy Policy or wish to exercise your rights (including requesting data deletion), please:
+- Join our [Support Server (https://discord.gg/B4E2NhAG9T)](https://discord.gg/B4E2NhAG9T)
+- Contact the developer team directly on Discord.
+
