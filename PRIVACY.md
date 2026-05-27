@@ -3,23 +3,30 @@
 **Effective Date:** 2025-12-23
 
 ## 1. Introduction
-We value your privacy. This Privacy Policy explains how **Luna** ("we", "us", or "our") collects, uses, and protects your information.
+We value your privacy. This Privacy Policy explains how **Icarus** ("we", "us", or "our") collects, uses, and protects your information.
 
 ## 2. Information We Collect
 We collect the minimum amount of data required to provide our services:
 
 ### 2.1 Automatically Collected Data
-- **User IDs**: We store Discord User IDs to track premium status, economy balances (if applicable), and command usage statistics.
-- **Guild IDs**: We store Guild (Server) IDs to save server-specific configurations (e.g., prefixes, DJ roles, welcome channels).
+- **User IDs**: We store Discord User IDs to track premium status, command usage statistics, and custom bot configurations (e.g., AutoMod whitelists).
+- **Guild IDs**: We store Guild (Server) IDs to save server-specific configurations (e.g., custom prefixes, welcome channels, and moderation logging channels).
 
-### 2.2 Message Content
-- We do **not** store the content of your messages permanently.
-- Message content is processed transiently only when required to execute a command (e.g., retrieving a song name from a command argument).
+### 2.2 Member and Presence Activity (Transient)
+- **Guild Members**: We process guild member events (joins, leaves, updates) in real-time to trigger the custom welcoming system and update administrative logs (such as audit logs and moderation tracking).
+- **Member Activity**: We process user activity status (such as playing status or Spotify status) transiently and purely in-memory when a user runs the profile activity command. We **do not** store or log any activity or presence data.
+
+### 2.3 Message Content
+- We **do not** store the content of your messages permanently.
+- Message content is processed transiently in-memory only when required to:
+  1. Parse and execute text-based prefix commands (e.g., music queries, moderation commands).
+  2. Scan messages via the AutoMod safety system to detect and delete malicious scam/phishing links, profanity, spam, and zalgo text in real-time.
 
 ## 3. How We Use Your Information
 We use the collected data solely for:
 - Providing and maintaining the core functionality of the bot.
 - Managing user preferences and server configurations.
+- Protecting servers from spam, scams, and administrative raids.
 - Analyzing usage trends to improve the bot's performance (anonymized).
 
 ## 4. Data Sharing
